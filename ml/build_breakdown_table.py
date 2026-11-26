@@ -61,7 +61,8 @@ def broke_down_next_30_days(row):
     return 0
 
 weekly["Breakdown_Next_30D"] = weekly.apply(broke_down_next_30_days, axis=1)
-
+# Save ALL weeks (with inputs) before dropping - predict.py uses the latest week of each machine
+weekly.to_csv("breakdown_features_all.csv", index=False)
 # The last 30 days of data can't be labelled fairly (we can't see their full future), so drop them
 last_date = weekly["Log_Date"].max()
 weekly = weekly[weekly["Log_Date"] <= last_date - pd.Timedelta(days=30)]

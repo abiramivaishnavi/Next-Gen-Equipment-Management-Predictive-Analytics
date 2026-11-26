@@ -27,7 +27,8 @@ import IncidentsPage from "./pages/IncidentsPage";
 import MaintenancePage from "./pages/MaintenancePage";
 import BreakdownsPage from "./pages/BreakdownsPage";
 import RepairsPage from "./pages/RepairsPage";
-
+import PredictiveMaintenancePage from "./pages/PredictiveMaintenancePage";
+import FuelForecastPage from "./pages/FuelForecastPage";
 // Every signed-in page, in one list. Who may open each one is decided in src/menu.js.
 const pages = [
   { path: "/", element: <DashboardPage /> },
@@ -51,8 +52,8 @@ const pages = [
   { path: "/operational-data", element: <OperationalPage /> },
   { path: "/reports", element: <RecordsHubPage /> },
   { path: "/records/:key", element: <RecordsPage /> },
-  { path: "/predictive-maintenance", element: <ComingSoonPage /> },
-  { path: "/fuel-forecast", element: <ComingSoonPage /> },
+  { path: "/predictive-maintenance", element: <PredictiveMaintenancePage /> },
+  { path: "/fuel-forecast", element: <FuelForecastPage /> },
 ];
 
 function App() {

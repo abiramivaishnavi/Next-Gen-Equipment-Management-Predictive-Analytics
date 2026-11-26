@@ -1,0 +1,528 @@
+{
+  "generated_at": "2026-11-19T19:34:43",
+  "data_note": "Predictions from models trained on SYNTHETIC demo data - estimates only.",
+  "maintenance": [
+    {
+      "Equipment_ID": "EQ-031",
+      "Equipment_Type": "Dozer",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "High",
+      "Risk_Score": 0.92,
+      "Age_Years": 11,
+      "Days_Since_Service": 133,
+      "Hours_Last_4W": 134.9
+    },
+    {
+      "Equipment_ID": "EQ-032",
+      "Equipment_Type": "Compactor",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "High",
+      "Risk_Score": 0.84,
+      "Age_Years": 8,
+      "Days_Since_Service": 119,
+      "Hours_Last_4W": 139.2
+    },
+    {
+      "Equipment_ID": "EQ-017",
+      "Equipment_Type": "Dozer",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "High",
+      "Risk_Score": 0.83,
+      "Age_Years": 5,
+      "Days_Since_Service": 147,
+      "Hours_Last_4W": 203.6
+    },
+    {
+      "Equipment_ID": "EQ-035",
+      "Equipment_Type": "Compactor",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "High",
+      "Risk_Score": 0.82,
+      "Age_Years": 10,
+      "Days_Since_Service": 84,
+      "Hours_Last_4W": 156.3
+    },
+    {
+      "Equipment_ID": "EQ-014",
+      "Equipment_Type": "Forklift",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "High",
+      "Risk_Score": 0.82,
+      "Age_Years": 10,
+      "Days_Since_Service": 84,
+      "Hours_Last_4W": 157.4
+    },
+    {
+      "Equipment_ID": "EQ-004",
+      "Equipment_Type": "Wheel Loader",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "High",
+      "Risk_Score": 0.81,
+      "Age_Years": 9,
+      "Days_Since_Service": 91,
+      "Hours_Last_4W": 144.9
+    },
+    {
+      "Equipment_ID": "EQ-010",
+      "Equipment_Type": "Dozer",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "High",
+      "Risk_Score": 0.79,
+      "Age_Years": 7,
+      "Days_Since_Service": 105,
+      "Hours_Last_4W": 161.1
+    },
+    {
+      "Equipment_ID": "EQ-036",
+      "Equipment_Type": "Grader",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "High",
+      "Risk_Score": 0.79,
+      "Age_Years": 7,
+      "Days_Since_Service": 105,
+      "Hours_Last_4W": 162.3
+    },
+    {
+      "Equipment_ID": "EQ-029",
+      "Equipment_Type": "Forklift",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "High",
+      "Risk_Score": 0.79,
+      "Age_Years": 9,
+      "Days_Since_Service": 77,
+      "Hours_Last_4W": 186.1
+    },
+    {
+      "Equipment_ID": "EQ-011",
+      "Equipment_Type": "Dump Truck",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "High",
+      "Risk_Score": 0.79,
+      "Age_Years": 9,
+      "Days_Since_Service": 84,
+      "Hours_Last_4W": 127.9
+    },
+    {
+      "Equipment_ID": "EQ-005",
+      "Equipment_Type": "Excavator",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "High",
+      "Risk_Score": 0.74,
+      "Age_Years": 9,
+      "Days_Since_Service": 63,
+      "Hours_Last_4W": 157.1
+    },
+    {
+      "Equipment_ID": "EQ-006",
+      "Equipment_Type": "Forklift",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "High",
+      "Risk_Score": 0.73,
+      "Age_Years": 10,
+      "Days_Since_Service": 49,
+      "Hours_Last_4W": 135.4
+    },
+    {
+      "Equipment_ID": "EQ-025",
+      "Equipment_Type": "Grader",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "High",
+      "Risk_Score": 0.73,
+      "Age_Years": 9,
+      "Days_Since_Service": 56,
+      "Hours_Last_4W": 150.8
+    },
+    {
+      "Equipment_ID": "EQ-041",
+      "Equipment_Type": "Forklift",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "High",
+      "Risk_Score": 0.7,
+      "Age_Years": 4,
+      "Days_Since_Service": 112,
+      "Hours_Last_4W": 185.9
+    },
+    {
+      "Equipment_ID": "EQ-027",
+      "Equipment_Type": "Wheel Loader",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "High",
+      "Risk_Score": 0.7,
+      "Age_Years": 10,
+      "Days_Since_Service": 42,
+      "Hours_Last_4W": 158.2
+    },
+    {
+      "Equipment_ID": "EQ-033",
+      "Equipment_Type": "Dozer",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "High",
+      "Risk_Score": 0.7,
+      "Age_Years": 8,
+      "Days_Since_Service": 70,
+      "Hours_Last_4W": 126.5
+    },
+    {
+      "Equipment_ID": "EQ-022",
+      "Equipment_Type": "Excavator",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Medium",
+      "Risk_Score": 0.68,
+      "Age_Years": 5,
+      "Days_Since_Service": 98,
+      "Hours_Last_4W": 140.4
+    },
+    {
+      "Equipment_ID": "EQ-001",
+      "Equipment_Type": "Wheel Loader",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Medium",
+      "Risk_Score": 0.67,
+      "Age_Years": 9,
+      "Days_Since_Service": 42,
+      "Hours_Last_4W": 165.4
+    },
+    {
+      "Equipment_ID": "EQ-044",
+      "Equipment_Type": "Excavator",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Medium",
+      "Risk_Score": 0.67,
+      "Age_Years": 5,
+      "Days_Since_Service": 84,
+      "Hours_Last_4W": 157.3
+    },
+    {
+      "Equipment_ID": "EQ-009",
+      "Equipment_Type": "Excavator",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Medium",
+      "Risk_Score": 0.66,
+      "Age_Years": 9,
+      "Days_Since_Service": 35,
+      "Hours_Last_4W": 172.1
+    },
+    {
+      "Equipment_ID": "EQ-045",
+      "Equipment_Type": "Dump Truck",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Medium",
+      "Risk_Score": 0.65,
+      "Age_Years": 3,
+      "Days_Since_Service": 112,
+      "Hours_Last_4W": 155.6
+    },
+    {
+      "Equipment_ID": "EQ-003",
+      "Equipment_Type": "Grader",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Medium",
+      "Risk_Score": 0.63,
+      "Age_Years": 6,
+      "Days_Since_Service": 70,
+      "Hours_Last_4W": 168.0
+    },
+    {
+      "Equipment_ID": "EQ-039",
+      "Equipment_Type": "Crane",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Medium",
+      "Risk_Score": 0.63,
+      "Age_Years": 5,
+      "Days_Since_Service": 63,
+      "Hours_Last_4W": 139.1
+    },
+    {
+      "Equipment_ID": "EQ-030",
+      "Equipment_Type": "Dump Truck",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Medium",
+      "Risk_Score": 0.61,
+      "Age_Years": 9,
+      "Days_Since_Service": 28,
+      "Hours_Last_4W": 156.7
+    },
+    {
+      "Equipment_ID": "EQ-020",
+      "Equipment_Type": "Grader",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Medium",
+      "Risk_Score": 0.61,
+      "Age_Years": 11,
+      "Days_Since_Service": 0,
+      "Hours_Last_4W": 142.4
+    },
+    {
+      "Equipment_ID": "EQ-018",
+      "Equipment_Type": "Forklift",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Medium",
+      "Risk_Score": 0.61,
+      "Age_Years": 10,
+      "Days_Since_Service": 7,
+      "Hours_Last_4W": 158.2
+    },
+    {
+      "Equipment_ID": "EQ-028",
+      "Equipment_Type": "Excavator",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Medium",
+      "Risk_Score": 0.6,
+      "Age_Years": 7,
+      "Days_Since_Service": 49,
+      "Hours_Last_4W": 161.2
+    },
+    {
+      "Equipment_ID": "EQ-012",
+      "Equipment_Type": "Forklift",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Medium",
+      "Risk_Score": 0.58,
+      "Age_Years": 5,
+      "Days_Since_Service": 70,
+      "Hours_Last_4W": 125.8
+    },
+    {
+      "Equipment_ID": "EQ-023",
+      "Equipment_Type": "Grader",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Medium",
+      "Risk_Score": 0.57,
+      "Age_Years": 6,
+      "Days_Since_Service": 56,
+      "Hours_Last_4W": 125.2
+    },
+    {
+      "Equipment_ID": "EQ-040",
+      "Equipment_Type": "Wheel Loader",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Medium",
+      "Risk_Score": 0.57,
+      "Age_Years": 7,
+      "Days_Since_Service": 42,
+      "Hours_Last_4W": 110.7
+    },
+    {
+      "Equipment_ID": "EQ-002",
+      "Equipment_Type": "Crane",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Medium",
+      "Risk_Score": 0.53,
+      "Age_Years": 8,
+      "Days_Since_Service": 14,
+      "Hours_Last_4W": 147.5
+    },
+    {
+      "Equipment_ID": "EQ-043",
+      "Equipment_Type": "Dozer",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Medium",
+      "Risk_Score": 0.52,
+      "Age_Years": 8,
+      "Days_Since_Service": 14,
+      "Hours_Last_4W": 113.4
+    },
+    {
+      "Equipment_ID": "EQ-034",
+      "Equipment_Type": "Crane",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Medium",
+      "Risk_Score": 0.51,
+      "Age_Years": 4,
+      "Days_Since_Service": 56,
+      "Hours_Last_4W": 167.1
+    },
+    {
+      "Equipment_ID": "EQ-038",
+      "Equipment_Type": "Dozer",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Medium",
+      "Risk_Score": 0.5,
+      "Age_Years": 6,
+      "Days_Since_Service": 28,
+      "Hours_Last_4W": 153.6
+    },
+    {
+      "Equipment_ID": "EQ-016",
+      "Equipment_Type": "Grader",
+      "As_Of_Week": "2026-09-27",
+      "Risk_Band": "Low",
+      "Risk_Score": 0.49,
+      "Age_Years": 1,
+      "Days_Since_Service": 98,
+      "Hours_Last_4W": 166.9
+    },
+    {
+      "Equipment_ID": "EQ-008",
+      "Equipment_Type": "Dozer",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Low",
+      "Risk_Score": 0.48,
+      "Age_Years": 7,
+      "Days_Since_Service": 7,
+      "Hours_Last_4W": 155.0
+    },
+    {
+      "Equipment_ID": "EQ-015",
+      "Equipment_Type": "Compactor",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Low",
+      "Risk_Score": 0.42,
+      "Age_Years": 4,
+      "Days_Since_Service": 35,
+      "Hours_Last_4W": 112.8
+    },
+    {
+      "Equipment_ID": "EQ-019",
+      "Equipment_Type": "Wheel Loader",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Low",
+      "Risk_Score": 0.39,
+      "Age_Years": 5,
+      "Days_Since_Service": 14,
+      "Hours_Last_4W": 116.2
+    },
+    {
+      "Equipment_ID": "EQ-013",
+      "Equipment_Type": "Dozer",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Low",
+      "Risk_Score": 0.38,
+      "Age_Years": 3,
+      "Days_Since_Service": 28,
+      "Hours_Last_4W": 148.8
+    },
+    {
+      "Equipment_ID": "EQ-026",
+      "Equipment_Type": "Wheel Loader",
+      "As_Of_Week": "2026-09-28",
+      "Risk_Band": "Low",
+      "Risk_Score": 0.38,
+      "Age_Years": 1,
+      "Days_Since_Service": 105,
+      "Hours_Last_4W": 138.3
+    },
+    {
+      "Equipment_ID": "EQ-024",
+      "Equipment_Type": "Excavator",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Low",
+      "Risk_Score": 0.35,
+      "Age_Years": 4,
+      "Days_Since_Service": 7,
+      "Hours_Last_4W": 150.8
+    },
+    {
+      "Equipment_ID": "EQ-037",
+      "Equipment_Type": "Compactor",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Low",
+      "Risk_Score": 0.32,
+      "Age_Years": 2,
+      "Days_Since_Service": 21,
+      "Hours_Last_4W": 151.2
+    },
+    {
+      "Equipment_ID": "EQ-021",
+      "Equipment_Type": "Dozer",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Low",
+      "Risk_Score": 0.29,
+      "Age_Years": 3,
+      "Days_Since_Service": 0,
+      "Hours_Last_4W": 150.8
+    },
+    {
+      "Equipment_ID": "EQ-042",
+      "Equipment_Type": "Crane",
+      "As_Of_Week": "2026-10-03",
+      "Risk_Band": "Low",
+      "Risk_Score": 0.22,
+      "Age_Years": 1,
+      "Days_Since_Service": 49,
+      "Hours_Last_4W": 192.6
+    },
+    {
+      "Equipment_ID": "EQ-007",
+      "Equipment_Type": "Grader",
+      "As_Of_Week": "2026-10-01",
+      "Risk_Band": "Low",
+      "Risk_Score": 0.18,
+      "Age_Years": 1,
+      "Days_Since_Service": 35,
+      "Hours_Last_4W": 142.3
+    }
+  ],
+  "fuel": [
+    {
+      "Project_ID": "PRJ-005",
+      "Forecast_Week": "2026-10-05",
+      "Forecast_Litres": 2016,
+      "Last_Week_Litres": 1776,
+      "Planned_Intensity": 2
+    },
+    {
+      "Project_ID": "PRJ-008",
+      "Forecast_Week": "2026-10-05",
+      "Forecast_Litres": 1544,
+      "Last_Week_Litres": 1330,
+      "Planned_Intensity": 0
+    },
+    {
+      "Project_ID": "PRJ-007",
+      "Forecast_Week": "2026-10-05",
+      "Forecast_Litres": 3018,
+      "Last_Week_Litres": 2958,
+      "Planned_Intensity": 0
+    },
+    {
+      "Project_ID": "PRJ-006",
+      "Forecast_Week": "2026-10-05",
+      "Forecast_Litres": 2858,
+      "Last_Week_Litres": 2946,
+      "Planned_Intensity": 0
+    },
+    {
+      "Project_ID": "PRJ-004",
+      "Forecast_Week": "2026-10-05",
+      "Forecast_Litres": 1390,
+      "Last_Week_Litres": 1316,
+      "Planned_Intensity": 2
+    },
+    {
+      "Project_ID": "PRJ-003",
+      "Forecast_Week": "2026-10-05",
+      "Forecast_Litres": 0,
+      "Last_Week_Litres": 0,
+      "Planned_Intensity": 0
+    },
+    {
+      "Project_ID": "PRJ-002",
+      "Forecast_Week": "2026-10-05",
+      "Forecast_Litres": 1364,
+      "Last_Week_Litres": 1138,
+      "Planned_Intensity": 0
+    },
+    {
+      "Project_ID": "PRJ-001",
+      "Forecast_Week": "2026-10-05",
+      "Forecast_Litres": 3458,
+      "Last_Week_Litres": 3773,
+      "Planned_Intensity": 0
+    },
+    {
+      "Project_ID": "PRJ-009",
+      "Forecast_Week": "2026-10-05",
+      "Forecast_Litres": 1588,
+      "Last_Week_Litres": 1737,
+      "Planned_Intensity": 0
+    },
+    {
+      "Project_ID": "PRJ-010",
+      "Forecast_Week": "2026-10-05",
+      "Forecast_Litres": 3097,
+      "Last_Week_Litres": 3360,
+      "Planned_Intensity": 0
+    }
+  ]
+}

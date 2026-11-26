@@ -29,8 +29,8 @@ export const MENUS = {
         { label: "Transfer Approval", to: "/transfer-approvals", icon: "transfer", eyebrow: "Logistics", desc: "Review pending transfer requests and approve or reject them." },
         { label: "Operational & Maintenance", to: "/operational-data", icon: "activity", eyebrow: "Oversight", desc: "Operational and maintenance data across the fleet." },
         { label: "Reports", to: "/reports", icon: "chart", eyebrow: "Insights", desc: "Pick a register, then search, filter and download its data." },
-        { label: "Predictive Maintenance", to: "/predictive-maintenance", icon: "shield", eyebrow: "Analytics", desc: "Breakdown-risk predictions (next phase)." },
-        { label: "Fuel Forecast", to: "/fuel-forecast", icon: "forecast", eyebrow: "Analytics", desc: "Fuel requirement forecast (next phase)." },
+        { label: "Predictive Maintenance", to: "/predictive-maintenance", icon: "shield", eyebrow: "Analytics", desc: "Breakdown-risk predictions." },
+        { label: "Fuel Forecast", to: "/fuel-forecast", icon: "forecast", eyebrow: "Analytics", desc: "Fuel requirement forecast." },
         { label: "Fuel Rates", to: "/fuel-rates", icon: "rate", eyebrow: "Settings", desc: "Maintain the fuel price (per litre, or per kWh for electricity) used to cost every fuel entry." }, // not in the wireframe, but someone must maintain fuel prices
         { label: "Employees", to: "/employees", icon: "users", eyebrow: "Administration", desc: "System users and their roles. New accounts wait here until you set them to Active." }, // not in the wireframe: somebody must approve new accounts
     ],

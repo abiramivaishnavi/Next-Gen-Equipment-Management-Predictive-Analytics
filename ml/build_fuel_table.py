@@ -51,12 +51,15 @@ by_project = weekly.groupby("Project_ID")
 # Inputs: what we know at the END of this week
 weekly["Fuel_Prev_Week"] = by_project["Fuel_L"].shift(1)                       # the week before
 weekly["Fuel_Avg_4W"] = by_project["Fuel_L"].transform(lambda s: s.rolling(4).mean())
-weekly["Intensity_Next_Week"] = by_project["Intensity"].shift(-1)             # PLANNED work, known in advance
+# PLANNED work for next week (plans are entered in advance, so this is known now)
+weekly["Intensity_Next_Week"] = weekly.apply(
+    lambda r: planned_intensity({"Project_ID": r["Project_ID"], "Week": r["Week"] + pd.Timedelta(days=7)}), axis=1)
 weekly["Week_Of_Year"] = (weekly["Week"] + pd.Timedelta(days=7)).dt.isocalendar().week.astype(int)
 
 # Output: next week's actual litres
 weekly["Fuel_Next_Week"] = by_project["Fuel_L"].shift(-1)
-
+# Save ALL weeks (with inputs) before dropping - predict.py uses the latest week of each project
+weekly.to_csv("fuel_features_all.csv", index=False)
 # Drop rows without a full history or without a next week
 weekly = weekly.dropna(subset=["Fuel_Prev_Week", "Fuel_Avg_4W", "Fuel_Next_Week"])
 
