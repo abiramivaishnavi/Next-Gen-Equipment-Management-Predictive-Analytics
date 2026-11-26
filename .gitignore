@@ -23,3 +23,4 @@ ml/ems_synthetic_data/
 ml/ems_synthetic_data_strong/
 ml/*.joblib
 ml/*.csv
+backend/uploads/

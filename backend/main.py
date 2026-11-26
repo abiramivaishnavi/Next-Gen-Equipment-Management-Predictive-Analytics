@@ -4,6 +4,7 @@ from database import get_connection
 from routers import role,employee,project,equipment, transfer, project_activity, utilization_log, fuel_log, incident, maintenance, breakdown, repair, fuel_rate, auth, dashboard
 from routers import records
 from routers import predictions
+from routers import incident_photo
 
 app = FastAPI(
     title="Equipment Management System API",
@@ -35,6 +36,7 @@ app.include_router(auth.router)
 app.include_router(dashboard.router)
 app.include_router(records.router)
 app.include_router(predictions.router)
+app.include_router(incident_photo.router)
 @app.get("/")
 def root():
     return {"message": "Equipment Management System API is running"}

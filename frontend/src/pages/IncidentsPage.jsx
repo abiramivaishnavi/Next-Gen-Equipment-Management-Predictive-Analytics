@@ -1,4 +1,5 @@
 import EntityPage from "../components/EntityPage";
+import IncidentPhotos from "../components/IncidentPhotos";
 
 const incidentsConfig = {
     title: "Incidents",
@@ -50,7 +51,12 @@ const incidentsConfig = {
 };
 
 function IncidentsPage() {
-    return <EntityPage config={incidentsConfig} />;
+    return (
+        <>
+            <EntityPage config={incidentsConfig} />
+            <IncidentPhotos canUpload={true} />
+        </>
+    );
 }
 
 export default IncidentsPage;
