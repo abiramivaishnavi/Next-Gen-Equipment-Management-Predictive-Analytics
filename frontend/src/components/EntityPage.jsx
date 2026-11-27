@@ -316,6 +316,8 @@ function EntityPage({ config }) {
                 ? apiClient.get(autoIdColumn.nextIdEndpoint).then((res) => res.data.next_id)
                 : Promise.resolve(null);
 
+        const wasNew = !editingId; // remembered now, because editingId is reset after saving
+
         // Editing an existing row -> PUT to /endpoint/{id}. Creating -> POST to /endpoint/.
         freshId
             .then((newId) => {
@@ -324,10 +326,12 @@ function EntityPage({ config }) {
                     ? apiClient.put(`${endpoint}${editingId}`, payload)
                     : apiClient.post(endpoint, payload);
             })
-            .then(() => {
+            .then((res) => {
                 setFormValues(emptyForm);
                 setEditingId(null);
                 fetchItems();
+                // Optional hook for a page: run extra work after a save, e.g. upload photos for the new incident.
+                if (config.onSaved) config.onSaved(res.data, wasNew);
             })
             .catch((err) => {
                 setSubmitError(formatApiError(err));
@@ -631,6 +635,8 @@ function EntityPage({ config }) {
                     </div>
                 ))}
                 </div>
+                {/* Optional extra content from the page, shown only when adding (e.g. the photo picker on Incidents). */}
+                {config.formExtra && !editingId && config.formExtra}
                 <div className="form-actions">
                     <button type="submit">{editingId ? "Update" : "Add"}</button>
                     {editingId && (
