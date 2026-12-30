@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import apiClient from "../api/client";
+import { useAuth } from "../auth/AuthContext";
+import IncidentDetails from "../components/IncidentDetails";
 
 const PAGE_SIZE = 25;
 const EMPTY_FILTERS = { q: "", equipment_id: "", project_id: "", date_from: "", date_to: "" };
@@ -43,6 +45,11 @@ function RecordsPage() {
     const [equipment, setEquipment] = useState([]);
     const [projects, setProjects] = useState([]);
     const requestNumber = useRef(0); // so a slow old answer can't overwrite a newer one
+    const { user } = useAuth();
+    const [detailsItem, setDetailsItem] = useState(null); // incident shown in the "View details" window
+    // Incidents get row buttons here too, so OLDER incidents (not in the "Latest entries" list) can be opened.
+    const isIncidents = key === "incidents";
+    const canEditIncidents = isIncidents && user?.Role === "site_engineer";
 
     // New register -> start fresh.
     useEffect(() => {
@@ -219,6 +226,7 @@ function RecordsPage() {
                                 {columns.map((c) => (
                                     <th key={c}>{heading(c)}</th>
                                 ))}
+                                {isIncidents && <th>Actions</th>}
                             </tr>
                         </thead>
                         <tbody>
@@ -227,6 +235,19 @@ function RecordsPage() {
                                     {columns.map((c) => (
                                         <td key={c}>{show(row[c])}</td>
                                     ))}
+                                    {isIncidents && (
+                                        <td>
+                                            <div className="row-actions">
+                                                <button type="button" onClick={() => setDetailsItem(row)}>View details</button>
+                                                {canEditIncidents && (
+                                                    <button type="button" className="btn-outline"
+                                                            onClick={() => navigate("/incidents", { state: { editIncident: row } })}>
+                                                        Edit
+                                                    </button>
+                                                )}
+                                            </div>
+                                        </td>
+                                    )}
                                 </tr>
                             ))}
                         </tbody>
@@ -249,6 +270,8 @@ function RecordsPage() {
                     </span>
                 </div>
             </div>
+
+            {detailsItem && <IncidentDetails incident={detailsItem} onClose={() => setDetailsItem(null)} />}
         </div>
     );
 }

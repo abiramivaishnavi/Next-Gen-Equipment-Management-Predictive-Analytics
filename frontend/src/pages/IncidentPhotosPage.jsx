@@ -13,6 +13,7 @@ function IncidentPhotosPage() {
     const [query, setQuery] = useState("");
     const [selected, setSelected] = useState(null);             // the incident whose details are open
     const [error, setError] = useState(null);
+    const [photoCounts, setPhotoCounts] = useState({});         // { "34": 2, ... }
 
     // Load the incidents (newest first) and the machine names once
     useEffect(() => {
@@ -23,6 +24,10 @@ function IncidentPhotosPage() {
         apiClient
             .get("/equipment/")
             .then((r) => setEquipmentNames(Object.fromEntries(r.data.map((e) => [e.Equipment_ID, e.Equipment_Name]))))
+            .catch(() => {});
+        apiClient
+            .get("/incident-photos/counts")
+            .then((r) => setPhotoCounts(r.data))
             .catch(() => {});
     }, []);
 
@@ -56,10 +61,10 @@ function IncidentPhotosPage() {
                         <tr>
                             <th>Incident ID</th>
                             <th>Equipment</th>
-                            <th>Project</th>
                             <th>Date</th>
                             <th>Type</th>
                             <th>Severity</th>
+                            <th>Photos</th>
                             <th>Actions</th>
                         </tr>
                     </thead>
@@ -68,11 +73,19 @@ function IncidentPhotosPage() {
                             <tr key={i.Incident_ID}>
                                 <td>{i.Incident_ID}</td>
                                 <td>{machine(i.Equipment_ID)}</td>
-                                <td>{i.Project_ID}</td>
                                 <td>{i.Incident_Date}</td>
                                 <td>{i.Incident_Type}</td>
                                 <td>{i.Severity}</td>
-                                <td><button type="button" onClick={() => setSelected(i)}>View details</button></td>
+                                <td>
+                                    <span className={photoCounts[String(i.Incident_ID)] ? "photo-count" : "photo-count none"}>
+                                        {photoCounts[String(i.Incident_ID)] || "-"}
+                                    </span>
+                                </td>
+                                <td>
+                                    <div className="row-actions">
+                                        <button type="button" onClick={() => setSelected(i)}>View details</button>
+                                    </div>
+                                </td>
                             </tr>
                         ))}
                     </tbody>

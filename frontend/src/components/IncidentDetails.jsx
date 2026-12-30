@@ -10,7 +10,8 @@ import apiClient from "../api/client";
  * cannot send the login token, so the server would answer 401.
  */
 export default function IncidentDetails({ incident, onClose }) {
-    const [equipment, setEquipment] = useState(null);   // { Equipment_Name, Equipment_Type, ... }
+    const [equipment, setEquipment] = useState(null);   // { Equipment_Name, Equipment_Type, Current_Status, ... }
+    const [project, setProject] = useState(null);       // { Project_Name, ... }
     const [photos, setPhotos] = useState([]);           // [{ Photo_ID, Original_Name, url }]
     const [index, setIndex] = useState(0);              // which photo is shown
     const [loading, setLoading] = useState(true);
@@ -23,6 +24,12 @@ export default function IncidentDetails({ incident, onClose }) {
             .get(`/equipment/${incident.Equipment_ID}`)
             .then((r) => setEquipment(r.data))
             .catch(() => setEquipment(null));
+        if (incident.Project_ID) {
+            apiClient
+                .get(`/projects/${incident.Project_ID}`)
+                .then((r) => setProject(r.data))
+                .catch(() => setProject(null));
+        }
 
         apiClient
             .get(`/incidents/${incident.Incident_ID}/photos`)
@@ -61,17 +68,23 @@ export default function IncidentDetails({ incident, onClose }) {
     const machine = equipment
         ? `${incident.Equipment_ID} - ${equipment.Equipment_Name} (${equipment.Equipment_Type})`
         : incident.Equipment_ID;
+    const site = project ? `${incident.Project_ID} - ${project.Project_Name}` : incident.Project_ID;
+    const type = incident.Incident_Type === "Other" && incident.Incident_Type_Other
+        ? `Other: ${incident.Incident_Type_Other}`
+        : incident.Incident_Type;
 
     const details = [
-        ["Incident ID", `#${incident.Incident_ID}`],
         ["Equipment", machine],
-        ["Project", incident.Project_ID],
-        ["Date", incident.Incident_Date],
-        ["Time (approx.)", String(incident.Incident_Time || "").slice(0, 5)],
-        ["Type", incident.Incident_Type],
+        ["Machine status now", equipment?.Current_Status || "-"],
+        ["Project", site || "-"],
+        ["Date and time", `${incident.Incident_Date}, ${String(incident.Incident_Time || "").slice(0, 5)} (approx.)`],
+        ["Type", type],
         ["Severity", incident.Severity],
         ["Description", incident.Description || "-"],
     ];
+
+    // "2026-12-30T11:20:15" -> "2026-12-30 11:20"
+    const when = (stamp) => String(stamp || "").replace("T", " ").slice(0, 16);
 
     const photo = photos[index];
 
@@ -99,7 +112,7 @@ export default function IncidentDetails({ incident, onClose }) {
                     </div>
 
                     {/* Photos */}
-                    <h4 style={{ margin: "20px 0 10px" }}>Photos</h4>
+                    <h4 style={{ margin: "20px 0 10px" }}>Photos{photos.length ? ` (${photos.length})` : ""}</h4>
                     {loading && <p className="card-sub">Loading photos...</p>}
                     {error && <p className="form-error">{error}</p>}
                     {!loading && !error && photos.length === 0 && (
@@ -117,7 +130,12 @@ export default function IncidentDetails({ incident, onClose }) {
                             ) : (
                                 <p className="card-sub">The image file for this photo is missing on the server.</p>
                             )}
-                            <div className="card-sub" style={{ marginTop: 6 }}>{photo.Original_Name}</div>
+                            <div className="card-sub" style={{ marginTop: 6 }}>
+                                {photo.Original_Name}
+                                {" · uploaded"}
+                                {photo.Uploaded_By_Name ? ` by ${photo.Uploaded_By_Name}` : ""}
+                                {photo.Uploaded_At ? ` on ${when(photo.Uploaded_At)}` : ""}
+                            </div>
 
                             {photos.length > 1 && (
                                 <div style={{ display: "flex", justifyContent: "center", alignItems: "center", gap: 12, marginTop: 10 }}>

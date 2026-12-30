@@ -83,11 +83,24 @@ async def upload_photo(incident_id: int, file: UploadFile = File(...), user: dic
 
 @router.get("/incidents/{incident_id}/photos")
 def list_photos(incident_id: int, user: dict = VIEW_ACCESS):
+    """The photos of one incident, oldest first, with the name of the person who uploaded each one."""
     with get_connection() as connection, connection.cursor(row_factory=dict_row) as cursor:
         cursor.execute(
-            'SELECT * FROM "INCIDENT_PHOTO" WHERE "Incident_ID" = %s ORDER BY "Uploaded_At";', (incident_id,)
+            'SELECT p.*, e."Employee_Name" AS "Uploaded_By_Name" '
+            'FROM "INCIDENT_PHOTO" p LEFT JOIN "EMPLOYEE" e ON e."Employee_ID" = p."Uploaded_By" '
+            'WHERE p."Incident_ID" = %s ORDER BY p."Uploaded_At";',
+            (incident_id,),
         )
         return cursor.fetchall()
+
+
+@router.get("/incident-photos/counts")
+def photo_counts(user: dict = VIEW_ACCESS):
+    """How many photos each incident has, e.g. {"34": 2, "35": 1}. One query for the whole list,
+    so the incident tables can show a Photos column without asking once per row."""
+    with get_connection() as connection, connection.cursor(row_factory=dict_row) as cursor:
+        cursor.execute('SELECT "Incident_ID", COUNT(*) AS n FROM "INCIDENT_PHOTO" GROUP BY "Incident_ID";')
+        return {str(row["Incident_ID"]): row["n"] for row in cursor.fetchall()}
 
 
 @router.get("/incident-photos/{photo_id}/file")

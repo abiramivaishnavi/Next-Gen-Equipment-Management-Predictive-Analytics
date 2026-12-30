@@ -71,6 +71,10 @@ function formatApiError(err) {
 function EntityPage({ config }) {
     const { title, endpoint, idField } = config;
     const columns = applyOverrides(endpoint, config.columns);
+    // Columns shown in the list. A column can be form-only (hideInTable), e.g. a long Description,
+    // and a page can add read-only list columns (extraTableColumns), e.g. a Photos count.
+    const tableColumns = columns.filter((c) => !c.hideInTable);
+    const extraTableColumns = config.extraTableColumns || [];
 
     // Latest-entries mode: ask the server for just the newest rows (fast) instead of loading the whole table.
     // Set `recordsKey: null` in a page's config to keep the old "load everything + search" behaviour.
@@ -275,6 +279,16 @@ function EntityPage({ config }) {
         // doesn't leave the user wondering why nothing seems to have happened.
         formRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
     };
+
+    // A page can ask to open one record for editing as soon as it loads (e.g. "Edit" on the All records page)
+    const initialEditDone = useRef(false);
+    useEffect(() => {
+        if (config.initialEditItem && !initialEditDone.current) {
+            initialEditDone.current = true;
+            handleEditClick(config.initialEditItem);
+        }
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [config.initialEditItem]);
 
     const handleCancelEdit = () => {
         setFormValues(emptyForm);
@@ -692,8 +706,11 @@ function EntityPage({ config }) {
             <table>
                 <thead>
                     <tr>
-                        {columns.map((col) => (
+                        {tableColumns.map((col) => (
                             <th key={col.name}>{col.unitFrom && !col.unitOnly && !hasUnitColumn ? `${col.label} (litres / kWh)` : col.label}</th>
+                        ))}
+                        {extraTableColumns.map((extra) => (
+                            <th key={extra.label}>{extra.label}</th>
                         ))}
                         <th>Actions</th>
                     </tr>
@@ -701,7 +718,7 @@ function EntityPage({ config }) {
                 <tbody>
                     {visibleItems.map((item) => (
                         <tr key={item[idField]}>
-                            {columns.map((col) => {
+                            {tableColumns.map((col) => {
                                 // For a "select" column (e.g. Equipment_ID), show the friendly
                                 // label (ID + Name) in the table too, not just the raw ID —
                                 // matches whatever the dropdown itself displays while editing.
@@ -729,19 +746,24 @@ function EntityPage({ config }) {
                                 }
                                 return <td key={col.name}>{String(displayValue ?? "")}</td>;
                             })}
+                            {extraTableColumns.map((extra) => (
+                                <td key={extra.label}>{extra.render(item)}</td>
+                            ))}
                             <td>
-                                {/* Optional: a page can add "View details" (e.g. Incidents, to show the photos) */}
-                                {config.onViewDetails && (
-                                    <button onClick={() => config.onViewDetails(item)} style={{ marginRight: "8px" }}>
-                                        View details
+                                <div className="row-actions">
+                                    {/* Optional: a page can add "View details" (e.g. Incidents, to show the photos) */}
+                                    {config.onViewDetails && (
+                                        <button type="button" onClick={() => config.onViewDetails(item)}>
+                                            View details
+                                        </button>
+                                    )}
+                                    <button type="button" className="btn-outline" onClick={() => handleEditClick(item)}>
+                                        Edit
                                     </button>
-                                )}
-                                <button onClick={() => handleEditClick(item)} style={{ marginRight: "8px" }}>
-                                    Edit
-                                </button>
-                                <button onClick={() => handleDelete(item[idField])}>
-                                    Delete
-                                </button>
+                                    <button type="button" className="btn-danger-outline" onClick={() => handleDelete(item[idField])}>
+                                        Delete
+                                    </button>
+                                </div>
                             </td>
                         </tr>
                     ))}

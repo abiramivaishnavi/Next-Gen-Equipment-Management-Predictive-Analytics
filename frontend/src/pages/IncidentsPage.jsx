@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { useLocation, useNavigate } from "react-router-dom";
 import apiClient from "../api/client";
 import EntityPage from "../components/EntityPage";
 import IncidentDetails from "../components/IncidentDetails";
@@ -29,9 +30,10 @@ const incidentsConfig = {
             derivedFrom: "Equipment_ID",
             derivedSourceField: "Current_Project_ID",
             required: true,
+            hideInTable: true,          // in the form; shown in "View details" (keeps the list short)
         },
         { name: "Incident_Date", label: "Incident Date", type: "date", required: true },
-        { name: "Incident_Time", label: "Incident Time (approx.)", type: "time", required: true },
+        { name: "Incident_Time", label: "Incident Time (approx.)", type: "time", required: true, hideInTable: true },
         {
             name: "Incident_Type",
             label: "Incident Type",
@@ -48,7 +50,7 @@ const incidentsConfig = {
             required: true,
             options: ["Minor", "Major", "Critical"],
         },
-        { name: "Description", label: "Description", type: "textarea" },
+        { name: "Description", label: "Description", type: "textarea", hideInTable: true },
     ],
 };
 
@@ -73,6 +75,23 @@ function IncidentsPage() {
     const [photoNote, setPhotoNote] = useState(null);      // { text, error } message under the picker
     const [editingId, setEditingId] = useState(null);      // incident being edited (null = new entry)
     const [detailsItem, setDetailsItem] = useState(null);  // incident shown in the "View details" window
+    const [photoCounts, setPhotoCounts] = useState({});    // { "34": 2, ... } for the Photos column
+
+    // Opened from "All records" -> Edit: remember that incident once, then clear it from the address
+    // history so a page refresh does not open it again.
+    const location = useLocation();
+    const navigate = useNavigate();
+    const [editFromRecords] = useState(location.state?.editIncident || null);
+    useEffect(() => {
+        if (location.state?.editIncident) navigate(location.pathname, { replace: true, state: null });
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, []);
+
+    // How many photos each incident has (one request for the whole list)
+    function loadCounts() {
+        apiClient.get("/incident-photos/counts").then((r) => setPhotoCounts(r.data)).catch(() => {});
+    }
+    useEffect(loadCounts, []);
 
     const room = MAX_PHOTOS - existing.length - photos.length;   // how many more photos can be added
 
@@ -150,6 +169,7 @@ function IncidentsPage() {
         }
         if (photo.url) URL.revokeObjectURL(photo.url);
         setExisting((list) => list.filter((p) => p.Photo_ID !== photo.Photo_ID));
+        loadCounts();
     }
 
     // Called by EntityPage after a save (new or edit): upload the picked photos for that incident
@@ -166,6 +186,7 @@ function IncidentsPage() {
             }
         }
         const uploaded = photos.length - failed;
+        loadCounts();
         clearPicked();
         clearExisting();
         setEditingId(null);
@@ -181,6 +202,7 @@ function IncidentsPage() {
     // An incident was deleted while being edited: its photos are gone too (ON DELETE CASCADE)
     function afterDelete(id) {
         if (String(id) === String(editingId)) cancelEdit();
+        loadCounts();
     }
 
     // The photo part of the form, shown just above the Add / Update button
@@ -240,6 +262,14 @@ function IncidentsPage() {
                 onEditCancel: cancelEdit,
                 onDeleted: afterDelete,
                 onViewDetails: setDetailsItem,
+                initialEditItem: editFromRecords,
+                extraTableColumns: [{
+                    label: "Photos",
+                    render: (item) => {
+                        const n = photoCounts[String(item.Incident_ID)] || 0;
+                        return <span className={n ? "photo-count" : "photo-count none"}>{n || "-"}</span>;
+                    },
+                }],
             }} />
             {detailsItem && <IncidentDetails incident={detailsItem} onClose={() => setDetailsItem(null)} />}
         </>
