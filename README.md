@@ -18,7 +18,7 @@ Built as an 8-week Software Engineering & Data Science internship project.
 | **Fleet Manager** | Approve or reject transfers, view operational and maintenance data, reports, fuel rates, employees, breakdown risk, fuel forecast and incident photos |
 
 - **Transfer workflow:** Site Engineer requests → Fleet Manager approves/rejects (reason required) → equipment moves to the new project.
-- **Incident photos:** up to 5 JPG/PNG photos per incident (10 MB each); the server checks the real file type; Mechanics and Fleet Managers have a view-only photo page.
+- **Incident photos:** up to 5 JPG/PNG photos per incident (10 MB each); the server checks the real file type. Photos can be attached when logging an incident or added later while editing it. A **View details** button in the incident list opens the incident with its photos, with Previous / Next to move between them. Mechanics and Fleet Managers get a view-only incident list with the same View details window.
 - **Reports:** search, filter and download any register as CSV or PDF.
 - **Security:** JWT login (8-hour token), salted PBKDF2 password hashing, role checks on every API route, new accounts stay inactive until a Fleet Manager activates them.
 
@@ -101,5 +101,5 @@ python predict.py
 - Models are trained on synthetic data; the next step is retraining on real historical data.
 - The ML scripts read demo CSV files; connecting them to the live database with a weekly scheduler is future work.
 - Fuel cost uses the latest diesel rate; separate forecasts per fuel type (petrol, electric) are future work.
-- Usability: a "View details" option in the incident list with next/previous photo navigation.
 - Deployment to a server, so site engineers can use the app and phone camera on site.
+- More usability improvements across the other registers, designed from the end user's point of view.

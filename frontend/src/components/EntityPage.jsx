@@ -269,6 +269,7 @@ function EntityPage({ config }) {
         setFormValues(nextFormValues);
         setEditingId(item[idField]);
         setSubmitError(null);
+        if (config.onEditStart) config.onEditStart(item); // optional hook, e.g. Incidents: get ready to add more photos
 
         // Bring the form into view so editing a row far down a long table
         // doesn't leave the user wondering why nothing seems to have happened.
@@ -279,6 +280,7 @@ function EntityPage({ config }) {
         setFormValues(emptyForm);
         setEditingId(null);
         setSubmitError(null);
+        if (config.onEditCancel) config.onEditCancel();
     };
 
     const handleSubmit = (e) => {
@@ -345,6 +347,7 @@ function EntityPage({ config }) {
             .delete(`${endpoint}${id}`)
             .then(() => {
                 fetchItems();
+                if (config.onDeleted) config.onDeleted(id); // optional hook, e.g. refresh the photo section
             })
             .catch((err) => {
                 alert(formatApiError(err));
@@ -636,7 +639,8 @@ function EntityPage({ config }) {
                 ))}
                 </div>
                 {/* Optional extra content from the page, shown only when adding (e.g. the photo picker on Incidents). */}
-                {config.formExtra && !editingId && config.formExtra}
+                {/* Optional extra part of the form (Incidents: the photo picker), for new entries and edits */}
+                {config.formExtra}
                 <div className="form-actions">
                     <button type="submit">{editingId ? "Update" : "Add"}</button>
                     {editingId && (
@@ -726,6 +730,12 @@ function EntityPage({ config }) {
                                 return <td key={col.name}>{String(displayValue ?? "")}</td>;
                             })}
                             <td>
+                                {/* Optional: a page can add "View details" (e.g. Incidents, to show the photos) */}
+                                {config.onViewDetails && (
+                                    <button onClick={() => config.onViewDetails(item)} style={{ marginRight: "8px" }}>
+                                        View details
+                                    </button>
+                                )}
                                 <button onClick={() => handleEditClick(item)} style={{ marginRight: "8px" }}>
                                     Edit
                                 </button>

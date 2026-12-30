@@ -1,7 +1,7 @@
 import { useState } from "react";
 import apiClient from "../api/client";
 import EntityPage from "../components/EntityPage";
-import IncidentPhotos from "../components/IncidentPhotos";
+import IncidentDetails from "../components/IncidentDetails";
 
 const incidentsConfig = {
     title: "Incidents",
@@ -57,34 +57,106 @@ const ALLOWED_TYPES = ["image/jpeg", "image/png"];
 const MAX_PHOTOS = 5;
 const MAX_BYTES = 10 * 1024 * 1024;
 
-function IncidentsPage() {
-    const [photos, setPhotos] = useState([]);           // [{ file, url }] picked for the incident being logged
-    const [photoMessage, setPhotoMessage] = useState(null);
-    const [lastSavedId, setLastSavedId] = useState(null);
+const thumbStyle = { width: 110, height: 80, objectFit: "cover", borderRadius: 6, border: "1px solid var(--ems-border)" };
+const removeStyle = { background: "none", border: "none", padding: 0, color: "var(--ems-bad)", fontWeight: 600, cursor: "pointer" };
 
-    // Keep only JPG/PNG up to 10 MB, and at most 5 in total
-    function pickPhotos(event) {
-        const picked = Array.from(event.target.files);
-        event.target.value = "";                         // so the same photo can be picked again
-        const good = picked.filter((f) => ALLOWED_TYPES.includes(f.type) && f.size <= MAX_BYTES);
-        const room = MAX_PHOTOS - photos.length;
-        const added = good.slice(0, room).map((file) => ({ file, url: URL.createObjectURL(file) }));
-        setPhotos([...photos, ...added]);
-        if (good.length < picked.length) setPhotoMessage("Some files were skipped: only JPG or PNG up to 10 MB.");
-        else if (good.length > room) setPhotoMessage(`At most ${MAX_PHOTOS} photos per incident.`);
-        else setPhotoMessage(null);
+/**
+ * Incidents page (Site Engineer).
+ * All photo work happens inside the form, so the user never has to look elsewhere:
+ *   - New incident: pick photos, they are uploaded when the incident is saved.
+ *   - Edit: the photos already attached are shown (Remove deletes one), and more can be added; they upload on Update.
+ *   - "View details" in the list opens the incident with its photos (Previous / Next).
+ */
+function IncidentsPage() {
+    const [photos, setPhotos] = useState([]);              // [{ file, url }] NEW photos picked in the form
+    const [existing, setExisting] = useState([]);          // [{ Photo_ID, Original_Name, url }] photos already saved (edit mode)
+    const [photoNote, setPhotoNote] = useState(null);      // { text, error } message under the picker
+    const [editingId, setEditingId] = useState(null);      // incident being edited (null = new entry)
+    const [detailsItem, setDetailsItem] = useState(null);  // incident shown in the "View details" window
+
+    const room = MAX_PHOTOS - existing.length - photos.length;   // how many more photos can be added
+
+    function clearPicked() {
+        photos.forEach((p) => URL.revokeObjectURL(p.url));
+        setPhotos([]);
     }
 
-    function removePhoto(index) {
+    function clearExisting() {
+        existing.forEach((p) => p.url && URL.revokeObjectURL(p.url));
+        setExisting([]);
+    }
+
+    // Keep only JPG/PNG up to 10 MB, and not more than the incident still has room for
+    function pickPhotos(event) {
+        const picked = Array.from(event.target.files);
+        event.target.value = "";                            // so the same photo can be picked again
+        const good = picked.filter((f) => ALLOWED_TYPES.includes(f.type) && f.size <= MAX_BYTES);
+        const added = good.slice(0, Math.max(room, 0)).map((file) => ({ file, url: URL.createObjectURL(file) }));
+        setPhotos([...photos, ...added]);
+        if (good.length < picked.length) setPhotoNote({ text: "Some files were skipped: only JPG or PNG up to 10 MB.", error: true });
+        else if (good.length > room) setPhotoNote({ text: `At most ${MAX_PHOTOS} photos per incident.`, error: true });
+        else setPhotoNote(null);
+    }
+
+    function removePicked(index) {
+        URL.revokeObjectURL(photos[index].url);
         setPhotos(photos.filter((_, i) => i !== index));
     }
 
-    // Called by EntityPage after a save. For a NEW incident, upload the picked photos with its new ID.
+    // Edit clicked: forget photos picked for a new entry, and show the photos this incident already has.
+    // Images are downloaded with the login token (an <img> tag alone cannot send it).
+    async function startEdit(item) {
+        clearPicked();
+        clearExisting();
+        setPhotoNote(null);
+        setEditingId(item.Incident_ID);
+        try {
+            const r = await apiClient.get(`/incidents/${item.Incident_ID}/photos`);
+            const withImages = await Promise.all(
+                r.data.map(async (p) => {
+                    try {
+                        const img = await apiClient.get(`/incident-photos/${p.Photo_ID}/file`, { responseType: "blob" });
+                        return { ...p, url: URL.createObjectURL(img.data) };
+                    } catch {
+                        return { ...p, url: null };          // file missing on the server
+                    }
+                })
+            );
+            setExisting(withImages);
+        } catch {
+            setPhotoNote({ text: "Could not load this incident's photos.", error: true });
+        }
+    }
+
+    function cancelEdit() {
+        clearPicked();
+        clearExisting();
+        setPhotoNote(null);
+        setEditingId(null);
+    }
+
+    // Remove a photo that is already saved (edit mode). It is deleted on the server straight away.
+    async function removeExisting(photo) {
+        if (!window.confirm("Remove this photo from the incident?")) return;
+        try {
+            await apiClient.delete(`/incident-photos/${photo.Photo_ID}`);
+            setPhotoNote({ text: "Photo removed.", error: false });
+        } catch (e) {
+            // 404 = it was already removed: just take it off the screen
+            if (e.response?.status !== 404) {
+                setPhotoNote({ text: e.response?.data?.detail || "Could not remove the photo.", error: true });
+                return;
+            }
+        }
+        if (photo.url) URL.revokeObjectURL(photo.url);
+        setExisting((list) => list.filter((p) => p.Photo_ID !== photo.Photo_ID));
+    }
+
+    // Called by EntityPage after a save (new or edit): upload the picked photos for that incident
     async function uploadPhotos(savedIncident, wasNew) {
-        if (!wasNew || photos.length === 0) return;
         const id = savedIncident.Incident_ID;
         let failed = 0;
-        for (const p of photos) {                        // one at a time, so the 5-photo limit is respected
+        for (const p of photos) {                           // one at a time, so the 5-photo limit is respected
             const form = new FormData();
             form.append("file", p.file);
             try {
@@ -94,37 +166,64 @@ function IncidentsPage() {
             }
         }
         const uploaded = photos.length - failed;
-        setPhotos([]);
-        setPhotoMessage(
-            failed
-                ? `Incident #${id} saved, but ${failed} photo(s) could not be uploaded - add them below.`
-                : `Incident #${id} saved with ${uploaded} photo(s).`
-        );
-        setLastSavedId(id);
+        clearPicked();
+        clearExisting();
+        setEditingId(null);
+        if (failed) {
+            setPhotoNote({ text: `Incident #${id} saved, but ${failed} photo(s) could not be uploaded. Click Edit on it to try again.`, error: true });
+        } else if (uploaded) {
+            setPhotoNote({ text: `Incident #${id} ${wasNew ? "saved" : "updated"} with ${uploaded} ${wasNew ? "" : "new "}photo(s).`, error: false });
+        } else {
+            setPhotoNote({ text: `Incident #${id} ${wasNew ? "saved" : "updated"}.`, error: false });
+        }
     }
 
-    // The photo picker, shown inside the form just above the Add button
+    // An incident was deleted while being edited: its photos are gone too (ON DELETE CASCADE)
+    function afterDelete(id) {
+        if (String(id) === String(editingId)) cancelEdit();
+    }
+
+    // The photo part of the form, shown just above the Add / Update button
     const photoPicker = (
         <div style={{ marginTop: 14 }}>
             <div className="field-label">Photos (optional)</div>
-            <label style={{ display: "inline-block", cursor: "pointer", padding: "8px 14px", border: "1px solid var(--ems-border)", borderRadius: 8, marginTop: 6 }}>
-                Attach photos
-                <input type="file" accept="image/jpeg,image/png" capture="environment" multiple
-                       onChange={pickPhotos} style={{ display: "none" }} />
-            </label>
-            <span className="card-sub" style={{ marginLeft: 10 }}>{photos.length} of {MAX_PHOTOS} selected</span>
-            {photoMessage && (
-                <p className={photoMessage.includes("saved with") ? "card-sub" : "form-error"} style={{ marginTop: 8 }}>{photoMessage}</p>
+
+            {/* Edit mode: the photos already attached to this incident */}
+            {editingId && existing.length > 0 && (
+                <>
+                    <div className="card-sub" style={{ marginTop: 6 }}>Already attached:</div>
+                    <div style={{ display: "flex", gap: 10, flexWrap: "wrap", marginTop: 6 }}>
+                        {existing.map((p) => (
+                            <div key={p.Photo_ID} style={{ width: 110 }}>
+                                {p.url
+                                    ? <img src={p.url} alt={p.Original_Name || "Incident photo"} style={thumbStyle} />
+                                    : <div className="card-sub" style={{ ...thumbStyle, display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", fontSize: "0.75rem" }}>File missing</div>}
+                                <button type="button" onClick={() => removeExisting(p)} style={removeStyle}>Remove</button>
+                            </div>
+                        ))}
+                    </div>
+                </>
             )}
+
+            <label style={{ display: "inline-block", cursor: room > 0 ? "pointer" : "not-allowed", opacity: room > 0 ? 1 : 0.5,
+                            padding: "8px 14px", border: "1px solid var(--ems-border)", borderRadius: 8, marginTop: 10 }}>
+                {editingId ? "Add more photos" : "Attach photos"}
+                <input type="file" accept="image/jpeg,image/png" capture="environment" multiple
+                       onChange={pickPhotos} disabled={room <= 0} style={{ display: "none" }} />
+            </label>
+            <span className="card-sub" style={{ marginLeft: 10 }}>
+                {existing.length + photos.length} of {MAX_PHOTOS} photos{editingId && photos.length ? ` (${photos.length} new, saved when you click Update)` : ""}
+            </span>
+            {photoNote && (
+                <p className={photoNote.error ? "form-error" : "card-sub"} style={{ marginTop: 8 }}>{photoNote.text}</p>
+            )}
+
+            {/* New photos picked in the form (not saved yet) */}
             <div style={{ display: "flex", gap: 10, flexWrap: "wrap", marginTop: 10 }}>
                 {photos.map((p, i) => (
                     <div key={p.url} style={{ width: 110 }}>
-                        <img src={p.url} alt={p.file.name}
-                             style={{ width: 110, height: 80, objectFit: "cover", borderRadius: 6, border: "1px solid var(--ems-border)" }} />
-                        <button type="button" onClick={() => removePhoto(i)}
-                                style={{ background: "none", border: "none", padding: 0, color: "var(--ems-bad)", fontWeight: 600, cursor: "pointer" }}>
-                            Remove
-                        </button>
+                        <img src={p.url} alt={p.file.name} style={thumbStyle} />
+                        <button type="button" onClick={() => removePicked(i)} style={removeStyle}>Remove</button>
                     </div>
                 ))}
             </div>
@@ -133,9 +232,16 @@ function IncidentsPage() {
 
     return (
         <>
-            <EntityPage config={{ ...incidentsConfig, formExtra: photoPicker, onSaved: uploadPhotos }} />
-            {/* key: re-created after each save, so it reloads and shows the incident just saved */}
-            <IncidentPhotos key={lastSavedId} canUpload={true} initialIncidentId={lastSavedId} />
+            <EntityPage config={{
+                ...incidentsConfig,
+                formExtra: photoPicker,
+                onSaved: uploadPhotos,
+                onEditStart: startEdit,
+                onEditCancel: cancelEdit,
+                onDeleted: afterDelete,
+                onViewDetails: setDetailsItem,
+            }} />
+            {detailsItem && <IncidentDetails incident={detailsItem} onClose={() => setDetailsItem(null)} />}
         </>
     );
 }
