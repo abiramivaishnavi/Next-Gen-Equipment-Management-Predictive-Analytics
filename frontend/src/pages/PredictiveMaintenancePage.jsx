@@ -48,7 +48,7 @@ export default function PredictiveMaintenancePage() {
                     <div>
                         <h3 className="card-title">Breakdown risk in the next 30 days</h3>
                         <div className="card-sub">
-                            {data.data_note} Generated {data.generated_at.replace("T", " ")}.
+                            Based on demo data
                         </div>
                     </div>
                 </div>

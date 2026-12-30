@@ -89,8 +89,12 @@ export default function IncidentPhotos({ canUpload, initialIncidentId }) {
         <div className="card-panel">
             <div className="card-head">
                 <div>
-                    <h3 className="card-title">Photos of earlier incidents</h3>
-                    <div className="card-sub">View the photos of an incident you logged before, or add more. To attach photos to a new incident, use "Attach photos" in the form above. JPG or PNG, up to 10 MB, at most 5 per incident.</div>
+                    <h3 className="card-title">{canUpload ? "Photos of earlier incidents" : "Incident photos"}</h3>
+                    <div className="card-sub">
+                        {canUpload
+                            ? 'View the photos of an incident you logged before, or add more. To attach photos to a new incident, use "Attach photos" in the form above. JPG or PNG, up to 10 MB, at most 5 per incident.'
+                            : "Select an incident to view its photos. Photos are added by Site Engineers when they log an incident."}
+                    </div>
                 </div>
             </div>
             <div className="form-body">

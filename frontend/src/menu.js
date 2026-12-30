@@ -23,12 +23,15 @@ export const MENUS = {
         { label: "Breakdowns", to: "/breakdowns", icon: "alert", eyebrow: "Workshop", desc: "Log unscheduled breakdowns. Status closes automatically when a repair is logged." },
         { label: "Repairs", to: "/repairs", icon: "tool", eyebrow: "Workshop", desc: "Repair records with parts replaced, labour hours and cost." },
         { label: "Maintenance History", to: "/maintenance-history", icon: "history", eyebrow: "History", desc: "Full service and repair history of a machine." },
+        { label: "Predictive Maintenance", to: "/predictive-maintenance", icon: "shield", eyebrow: "Analytics", desc: "Breakdown risk for every machine in the next 30 days. Inspect High-risk machines first." },
+        { label: "Incident Photos", to: "/incident-photos", icon: "shield", eyebrow: "Safety", desc: "View photos of incidents logged by Site Engineers (view only)." },
     ],
     fleet_manager: [
         { label: "Dashboard", to: "/", icon: "dashboard", eyebrow: "Overview", desc: "Operational snapshot across all project sites." },
         { label: "Transfer Approval", to: "/transfer-approvals", icon: "transfer", eyebrow: "Logistics", desc: "Review pending transfer requests and approve or reject them." },
         { label: "Operational & Maintenance", to: "/operational-data", icon: "activity", eyebrow: "Oversight", desc: "Operational and maintenance data across the fleet." },
         { label: "Reports", to: "/reports", icon: "chart", eyebrow: "Insights", desc: "Pick a register, then search, filter and download its data." },
+        { label: "Incident Photos", to: "/incident-photos", icon: "shield", eyebrow: "Safety", desc: "View photos of incidents logged by Site Engineers (view only)." },
         { label: "Predictive Maintenance", to: "/predictive-maintenance", icon: "shield", eyebrow: "Analytics", desc: "Breakdown-risk predictions." },
         { label: "Fuel Forecast", to: "/fuel-forecast", icon: "forecast", eyebrow: "Analytics", desc: "Fuel requirement forecast." },
         { label: "Fuel Rates", to: "/fuel-rates", icon: "rate", eyebrow: "Settings", desc: "Maintain the fuel price (per litre, or per kWh for electricity) used to cost every fuel entry." }, // not in the wireframe, but someone must maintain fuel prices

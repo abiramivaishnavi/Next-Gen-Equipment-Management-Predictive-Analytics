@@ -1,6 +1,5 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from database import get_connection
 from routers import role,employee,project,equipment, transfer, project_activity, utilization_log, fuel_log, incident, maintenance, breakdown, repair, fuel_rate, auth, dashboard
 from routers import records
 from routers import predictions

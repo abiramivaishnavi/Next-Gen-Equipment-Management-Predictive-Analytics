@@ -48,7 +48,7 @@ export default function FuelForecastPage() {
                     <div>
                         <h3 className="card-title">Fuel needed next week, by project</h3>
                         <div className="card-sub">
-                            {data.data_note} Generated {data.generated_at.replace("T", " ")}.
+                            Based on demo data
                         </div>
                     </div>
                 </div>

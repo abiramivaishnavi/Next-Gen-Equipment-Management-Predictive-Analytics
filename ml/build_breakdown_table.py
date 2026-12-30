@@ -31,7 +31,7 @@ weekly["Hours_Last_4W"] = (
 # Input 3: total hours the machine has worked so far (running total, per machine)
 weekly["Cumulative_Hours"] = weekly.groupby("Equipment_ID")["Operating_Hours"].cumsum()
 
-# Input 4: days since the last service ON OR BEFORE this week
+# Input 4:days since the last service ON OR BEFORE this week
 weekly = weekly.sort_values("Log_Date")                     # merge_asof needs rows sorted by date
 maintenance = maintenance.sort_values("Service_Date")
 weekly = pd.merge_asof(

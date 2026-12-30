@@ -1,4 +1,5 @@
 import pandas as pd
+pd.set_option("display.width", 250)
 pd.set_option("display.max_columns", None)
 
 folder = "ems_synthetic_data_strong"

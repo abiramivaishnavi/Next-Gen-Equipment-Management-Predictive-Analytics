@@ -20,6 +20,8 @@ router = APIRouter(prefix="/predictions", tags=["Predictions"])
 PREDICTIONS_FILE = Path(__file__).resolve().parents[2] / "ml" / "predictions.json"
 
 FLEET_MANAGER = Depends(require_roles("fleet_manager"))
+# Breakdown risk is also for the Workshop Mechanic, who decides which machines to inspect first
+MAINTENANCE_VIEW = Depends(require_roles("fleet_manager", "mechanic"))
 
 
 def load_predictions() -> dict:
@@ -31,7 +33,7 @@ def load_predictions() -> dict:
 
 
 @router.get("/maintenance")
-def maintenance_predictions(user: dict = FLEET_MANAGER):
+def maintenance_predictions(user: dict = MAINTENANCE_VIEW):
     data = load_predictions()
     return {
         "generated_at": data["generated_at"],
