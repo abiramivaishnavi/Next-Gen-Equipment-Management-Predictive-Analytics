@@ -1,0 +1,406 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="734" height="1023" viewBox="0 0 734 1023" xmlns:c2pa="http://c2pa.org/manifest"><rect width="100%" height="100%" fill="#fff"/>
+<rect x="48" y="30" width="170" height="75" rx="0" fill="#fff" stroke="#222" stroke-width="1.3"/>
+<rect x="48" y="30" width="170" height="24" rx="0" fill="#D9D9D9" stroke="#222" stroke-width="1.3"/>
+<text x="133.0" y="46.5" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">ROLE</text>
+<text x="56" y="66.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Role_ID</text>
+<text x="211" y="66.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">PK</text>
+<line x1="48" y1="71" x2="218" y2="71" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="83.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Role_Name</text>
+<line x1="48" y1="88" x2="218" y2="88" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="100.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Role_Description</text>
+<rect x="48" y="131" width="170" height="143" rx="0" fill="#fff" stroke="#222" stroke-width="1.3"/>
+<rect x="48" y="131" width="170" height="24" rx="0" fill="#D9D9D9" stroke="#222" stroke-width="1.3"/>
+<text x="133.0" y="147.5" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">EMPLOYEE</text>
+<text x="56" y="167.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Employee_ID</text>
+<text x="211" y="167.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">PK</text>
+<line x1="48" y1="172" x2="218" y2="172" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="184.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Employee_Name</text>
+<line x1="48" y1="189" x2="218" y2="189" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="201.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Email</text>
+<line x1="48" y1="206" x2="218" y2="206" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="218.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Phone</text>
+<line x1="48" y1="223" x2="218" y2="223" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="235.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Role_ID</text>
+<text x="211" y="235.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">FK</text>
+<line x1="48" y1="240" x2="218" y2="240" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="252.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Employee_Status</text>
+<line x1="48" y1="257" x2="218" y2="257" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="269.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Password_Hash</text>
+<rect x="48" y="300" width="170" height="211" rx="0" fill="#fff" stroke="#222" stroke-width="1.3"/>
+<rect x="48" y="300" width="170" height="24" rx="0" fill="#D9D9D9" stroke="#222" stroke-width="1.3"/>
+<text x="133.0" y="316.5" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">TRANSFER</text>
+<text x="56" y="336.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Transfer_ID</text>
+<text x="211" y="336.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">PK</text>
+<line x1="48" y1="341" x2="218" y2="341" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="353.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Equipment_ID</text>
+<text x="211" y="353.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">FK</text>
+<line x1="48" y1="358" x2="218" y2="358" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="370.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">From_Project_ID</text>
+<text x="211" y="370.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">FK</text>
+<line x1="48" y1="375" x2="218" y2="375" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="387.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">To_Project_ID</text>
+<text x="211" y="387.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">FK</text>
+<line x1="48" y1="392" x2="218" y2="392" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="404.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Requested_By</text>
+<text x="211" y="404.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">FK</text>
+<line x1="48" y1="409" x2="218" y2="409" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="421.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Approved_By</text>
+<text x="211" y="421.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">FK</text>
+<line x1="48" y1="426" x2="218" y2="426" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="438.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Request_Date</text>
+<line x1="48" y1="443" x2="218" y2="443" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="455.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Effective_Transfer_Date</text>
+<line x1="48" y1="460" x2="218" y2="460" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="472.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Transfer_Status</text>
+<line x1="48" y1="477" x2="218" y2="477" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="489.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Rejection_Reason</text>
+<line x1="48" y1="494" x2="218" y2="494" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="506.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Transfer_Notes</text>
+<rect x="48" y="537" width="170" height="177" rx="0" fill="#fff" stroke="#222" stroke-width="1.3"/>
+<rect x="48" y="537" width="170" height="24" rx="0" fill="#D9D9D9" stroke="#222" stroke-width="1.3"/>
+<text x="133.0" y="553.5" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">INCIDENT</text>
+<text x="56" y="573.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Incident_ID</text>
+<text x="211" y="573.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">PK</text>
+<line x1="48" y1="578" x2="218" y2="578" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="590.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Equipment_ID</text>
+<text x="211" y="590.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">FK</text>
+<line x1="48" y1="595" x2="218" y2="595" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="607.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Project_ID</text>
+<text x="211" y="607.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">FK</text>
+<line x1="48" y1="612" x2="218" y2="612" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="624.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Incident_Date</text>
+<line x1="48" y1="629" x2="218" y2="629" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="641.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Incident_Type</text>
+<line x1="48" y1="646" x2="218" y2="646" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="658.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Severity</text>
+<line x1="48" y1="663" x2="218" y2="663" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="675.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Description</text>
+<line x1="48" y1="680" x2="218" y2="680" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="692.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Incident_Time</text>
+<line x1="48" y1="697" x2="218" y2="697" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="709.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Incident_Type_Other</text>
+<rect x="48" y="740" width="170" height="160" rx="0" fill="#fff" stroke="#222" stroke-width="1.3"/>
+<rect x="48" y="740" width="170" height="24" rx="0" fill="#D9D9D9" stroke="#222" stroke-width="1.3"/>
+<text x="133.0" y="756.5" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">INCIDENT_PHOTO</text>
+<text x="56" y="776.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Photo_ID</text>
+<text x="211" y="776.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">PK</text>
+<line x1="48" y1="781" x2="218" y2="781" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="793.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Incident_ID</text>
+<text x="211" y="793.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">FK</text>
+<line x1="48" y1="798" x2="218" y2="798" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="810.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">File_Name</text>
+<line x1="48" y1="815" x2="218" y2="815" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="827.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Original_Name</text>
+<line x1="48" y1="832" x2="218" y2="832" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="844.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Content_Type</text>
+<line x1="48" y1="849" x2="218" y2="849" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="861.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">File_Size</text>
+<line x1="48" y1="866" x2="218" y2="866" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="878.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Uploaded_By</text>
+<text x="211" y="878.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">FK</text>
+<line x1="48" y1="883" x2="218" y2="883" stroke="#DDD" stroke-width="0.7"/>
+<text x="56" y="895.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Uploaded_At</text>
+<rect x="528" y="30" width="170" height="126" rx="0" fill="#fff" stroke="#222" stroke-width="1.3"/>
+<rect x="528" y="30" width="170" height="24" rx="0" fill="#D9D9D9" stroke="#222" stroke-width="1.3"/>
+<text x="613.0" y="46.5" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">PROJECT_ACTIVITY</text>
+<text x="536" y="66.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Activity_ID</text>
+<text x="691" y="66.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">PK</text>
+<line x1="528" y1="71" x2="698" y2="71" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="83.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Project_ID</text>
+<text x="691" y="83.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">FK</text>
+<line x1="528" y1="88" x2="698" y2="88" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="100.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Activity_Name</text>
+<line x1="528" y1="105" x2="698" y2="105" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="117.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Start_Date</text>
+<line x1="528" y1="122" x2="698" y2="122" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="134.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">End_Date</text>
+<line x1="528" y1="139" x2="698" y2="139" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="151.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Expected_Intensity</text>
+<rect x="528" y="182" width="170" height="109" rx="0" fill="#fff" stroke="#222" stroke-width="1.3"/>
+<rect x="528" y="182" width="170" height="24" rx="0" fill="#D9D9D9" stroke="#222" stroke-width="1.3"/>
+<text x="613.0" y="198.5" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">UTILIZATION_LOG</text>
+<text x="536" y="218.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Utilization_ID</text>
+<text x="691" y="218.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">PK</text>
+<line x1="528" y1="223" x2="698" y2="223" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="235.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Equipment_ID</text>
+<text x="691" y="235.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">FK</text>
+<line x1="528" y1="240" x2="698" y2="240" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="252.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Project_ID</text>
+<text x="691" y="252.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">FK</text>
+<line x1="528" y1="257" x2="698" y2="257" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="269.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Log_Date</text>
+<line x1="528" y1="274" x2="698" y2="274" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="286.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Operating_Hours</text>
+<rect x="528" y="317" width="170" height="126" rx="0" fill="#fff" stroke="#222" stroke-width="1.3"/>
+<rect x="528" y="317" width="170" height="24" rx="0" fill="#D9D9D9" stroke="#222" stroke-width="1.3"/>
+<text x="613.0" y="333.5" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">FUEL_LOG</text>
+<text x="536" y="353.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Fuel_Log_ID</text>
+<text x="691" y="353.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">PK</text>
+<line x1="528" y1="358" x2="698" y2="358" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="370.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Equipment_ID</text>
+<text x="691" y="370.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">FK</text>
+<line x1="528" y1="375" x2="698" y2="375" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="387.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Project_ID</text>
+<text x="691" y="387.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">FK</text>
+<line x1="528" y1="392" x2="698" y2="392" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="404.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Fuel_Date</text>
+<line x1="528" y1="409" x2="698" y2="409" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="421.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Fuel_Consumed</text>
+<line x1="528" y1="426" x2="698" y2="426" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="438.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Fuel_Cost</text>
+<rect x="528" y="469" width="170" height="160" rx="0" fill="#fff" stroke="#222" stroke-width="1.3"/>
+<rect x="528" y="469" width="170" height="24" rx="0" fill="#D9D9D9" stroke="#222" stroke-width="1.3"/>
+<text x="613.0" y="485.5" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">MAINTENANCE</text>
+<text x="536" y="505.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Maintenance_ID</text>
+<text x="691" y="505.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">PK</text>
+<line x1="528" y1="510" x2="698" y2="510" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="522.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Equipment_ID</text>
+<text x="691" y="522.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">FK</text>
+<line x1="528" y1="527" x2="698" y2="527" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="539.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Service_Date</text>
+<line x1="528" y1="544" x2="698" y2="544" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="556.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Maintenance_Type</text>
+<line x1="528" y1="561" x2="698" y2="561" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="573.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Meter_Reading</text>
+<line x1="528" y1="578" x2="698" y2="578" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="590.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Service_Details</text>
+<line x1="528" y1="595" x2="698" y2="595" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="607.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Next_Service_Date</text>
+<line x1="528" y1="612" x2="698" y2="612" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="624.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Total_Cost</text>
+<rect x="528" y="655" width="170" height="126" rx="0" fill="#fff" stroke="#222" stroke-width="1.3"/>
+<rect x="528" y="655" width="170" height="24" rx="0" fill="#D9D9D9" stroke="#222" stroke-width="1.3"/>
+<text x="613.0" y="671.5" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">BREAKDOWN</text>
+<text x="536" y="691.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Breakdown_ID</text>
+<text x="691" y="691.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">PK</text>
+<line x1="528" y1="696" x2="698" y2="696" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="708.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Equipment_ID</text>
+<text x="691" y="708.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">FK</text>
+<line x1="528" y1="713" x2="698" y2="713" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="725.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Breakdown_Date</text>
+<line x1="528" y1="730" x2="698" y2="730" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="742.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Description</text>
+<line x1="528" y1="747" x2="698" y2="747" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="759.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Downtime_Hours</text>
+<line x1="528" y1="764" x2="698" y2="764" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="776.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Breakdown_Status</text>
+<rect x="528" y="807" width="170" height="160" rx="0" fill="#fff" stroke="#222" stroke-width="1.3"/>
+<rect x="528" y="807" width="170" height="24" rx="0" fill="#D9D9D9" stroke="#222" stroke-width="1.3"/>
+<text x="613.0" y="823.5" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">REPAIR</text>
+<text x="536" y="843.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Repair_ID</text>
+<text x="691" y="843.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">PK</text>
+<line x1="528" y1="848" x2="698" y2="848" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="860.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Breakdown_ID</text>
+<text x="691" y="860.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">FK</text>
+<line x1="528" y1="865" x2="698" y2="865" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="877.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Repair_Date</text>
+<line x1="528" y1="882" x2="698" y2="882" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="894.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Parts_Replaced</text>
+<line x1="528" y1="899" x2="698" y2="899" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="911.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Labor_Hours</text>
+<line x1="528" y1="916" x2="698" y2="916" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="928.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Parts_Cost</text>
+<line x1="528" y1="933" x2="698" y2="933" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="945.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Labor_Cost</text>
+<line x1="528" y1="950" x2="698" y2="950" stroke="#DDD" stroke-width="0.7"/>
+<text x="536" y="962.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Repair_Details</text>
+<rect x="280" y="30" width="170" height="126" rx="0" fill="#fff" stroke="#222" stroke-width="1.3"/>
+<rect x="280" y="30" width="170" height="24" rx="0" fill="#D9D9D9" stroke="#222" stroke-width="1.3"/>
+<text x="365.0" y="46.5" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">PROJECT</text>
+<text x="288" y="66.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Project_ID</text>
+<text x="443" y="66.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">PK</text>
+<line x1="280" y1="71" x2="450" y2="71" stroke="#DDD" stroke-width="0.7"/>
+<text x="288" y="83.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Project_Name</text>
+<line x1="280" y1="88" x2="450" y2="88" stroke="#DDD" stroke-width="0.7"/>
+<text x="288" y="100.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Location</text>
+<line x1="280" y1="105" x2="450" y2="105" stroke="#DDD" stroke-width="0.7"/>
+<text x="288" y="117.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Start_Date</text>
+<line x1="280" y1="122" x2="450" y2="122" stroke="#DDD" stroke-width="0.7"/>
+<text x="288" y="134.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Expected_End_Date</text>
+<line x1="280" y1="139" x2="450" y2="139" stroke="#DDD" stroke-width="0.7"/>
+<text x="288" y="151.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Project_Status</text>
+<rect x="280" y="246" width="170" height="228" rx="0" fill="#fff" stroke="#222" stroke-width="1.3"/>
+<rect x="280" y="246" width="170" height="24" rx="0" fill="#D9D9D9" stroke="#222" stroke-width="1.3"/>
+<text x="365.0" y="262.5" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">EQUIPMENT</text>
+<text x="288" y="282.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Equipment_ID</text>
+<text x="443" y="282.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">PK</text>
+<line x1="280" y1="287" x2="450" y2="287" stroke="#DDD" stroke-width="0.7"/>
+<text x="288" y="299.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Equipment_Type</text>
+<line x1="280" y1="304" x2="450" y2="304" stroke="#DDD" stroke-width="0.7"/>
+<text x="288" y="316.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Manufacturer</text>
+<line x1="280" y1="321" x2="450" y2="321" stroke="#DDD" stroke-width="0.7"/>
+<text x="288" y="333.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Model</text>
+<line x1="280" y1="338" x2="450" y2="338" stroke="#DDD" stroke-width="0.7"/>
+<text x="288" y="350.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Manufacturing_Year</text>
+<line x1="280" y1="355" x2="450" y2="355" stroke="#DDD" stroke-width="0.7"/>
+<text x="288" y="367.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Fuel_Type</text>
+<line x1="280" y1="372" x2="450" y2="372" stroke="#DDD" stroke-width="0.7"/>
+<text x="288" y="384.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Capacity</text>
+<line x1="280" y1="389" x2="450" y2="389" stroke="#DDD" stroke-width="0.7"/>
+<text x="288" y="401.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Capacity_Unit</text>
+<line x1="280" y1="406" x2="450" y2="406" stroke="#DDD" stroke-width="0.7"/>
+<text x="288" y="418.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Purchase_Date</text>
+<line x1="280" y1="423" x2="450" y2="423" stroke="#DDD" stroke-width="0.7"/>
+<text x="288" y="435.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Current_Status</text>
+<line x1="280" y1="440" x2="450" y2="440" stroke="#DDD" stroke-width="0.7"/>
+<text x="288" y="452.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Equipment_Name</text>
+<line x1="280" y1="457" x2="450" y2="457" stroke="#DDD" stroke-width="0.7"/>
+<text x="288" y="469.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Current_Project_ID</text>
+<text x="443" y="469.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">FK</text>
+<rect x="280" y="544" width="170" height="92" rx="0" fill="#fff" stroke="#222" stroke-width="1.3"/>
+<rect x="280" y="544" width="170" height="24" rx="0" fill="#D9D9D9" stroke="#222" stroke-width="1.3"/>
+<text x="365.0" y="560.5" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">FUEL_RATE</text>
+<text x="288" y="580.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Fuel_Rate_ID</text>
+<text x="443" y="580.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#111">PK</text>
+<line x1="280" y1="585" x2="450" y2="585" stroke="#DDD" stroke-width="0.7"/>
+<text x="288" y="597.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Fuel_Type</text>
+<line x1="280" y1="602" x2="450" y2="602" stroke="#DDD" stroke-width="0.7"/>
+<text x="288" y="614.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Rate_Per_Liter</text>
+<line x1="280" y1="619" x2="450" y2="619" stroke="#DDD" stroke-width="0.7"/>
+<text x="288" y="631.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Effective_Date</text>
+<polyline points="48,62.5 32,62.5 32,231.5 48,231.5" fill="none" stroke="#1F3A5F" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="41.0" y1="57.5" x2="41.0" y2="67.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="37.0" y1="57.5" x2="37.0" y2="67.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="38.0" y1="231.5" x2="48.0" y2="237.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="38.0" y1="231.5" x2="48.0" y2="231.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="38.0" y1="231.5" x2="48.0" y2="225.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="34.0" y1="226.5" x2="34.0" y2="236.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<polyline points="48,163.5 20,163.5 20,400.5 48,400.5" fill="none" stroke="#1F3A5F" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="41.0" y1="158.5" x2="41.0" y2="168.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="37.0" y1="158.5" x2="37.0" y2="168.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="38.0" y1="400.5" x2="48.0" y2="406.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="38.0" y1="400.5" x2="48.0" y2="400.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="38.0" y1="400.5" x2="48.0" y2="394.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="34.0" y1="395.5" x2="34.0" y2="405.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<polyline points="48,163.5 20,163.5 20,417.5 48,417.5" fill="none" stroke="#1F3A5F" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="41.0" y1="158.5" x2="41.0" y2="168.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="37.0" y1="158.5" x2="37.0" y2="168.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="38.0" y1="417.5" x2="48.0" y2="423.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="38.0" y1="417.5" x2="48.0" y2="417.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="38.0" y1="417.5" x2="48.0" y2="411.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="34.0" y1="412.5" x2="34.0" y2="422.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<polyline points="48,163.5 20,163.5 20,874.5 48,874.5" fill="none" stroke="#1F3A5F" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="41.0" y1="158.5" x2="41.0" y2="168.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="37.0" y1="158.5" x2="37.0" y2="168.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="38.0" y1="874.5" x2="48.0" y2="880.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="38.0" y1="874.5" x2="48.0" y2="874.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="38.0" y1="874.5" x2="48.0" y2="868.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="34.0" y1="869.5" x2="34.0" y2="879.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<polyline points="48,569.5 34,569.5 34,789.5 48,789.5" fill="none" stroke="#1F3A5F" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="41.0" y1="564.5" x2="41.0" y2="574.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="37.0" y1="564.5" x2="37.0" y2="574.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="38.0" y1="789.5" x2="48.0" y2="795.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="38.0" y1="789.5" x2="48.0" y2="789.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="38.0" y1="789.5" x2="48.0" y2="783.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="34.0" y1="784.5" x2="34.0" y2="794.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<polyline points="280,62.5 242,62.5 242,366.5 218,366.5" fill="none" stroke="#1F3A5F" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="273.0" y1="57.5" x2="273.0" y2="67.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="269.0" y1="57.5" x2="269.0" y2="67.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="228.0" y1="366.5" x2="218.0" y2="360.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="228.0" y1="366.5" x2="218.0" y2="366.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="228.0" y1="366.5" x2="218.0" y2="372.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="232.0" y1="371.5" x2="232.0" y2="361.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<polyline points="280,62.5 242,62.5 242,383.5 218,383.5" fill="none" stroke="#1F3A5F" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="273.0" y1="57.5" x2="273.0" y2="67.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="269.0" y1="57.5" x2="269.0" y2="67.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="228.0" y1="383.5" x2="218.0" y2="377.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="228.0" y1="383.5" x2="218.0" y2="383.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="228.0" y1="383.5" x2="218.0" y2="389.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="232.0" y1="388.5" x2="232.0" y2="378.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<polyline points="280,62.5 242,62.5 242,603.5 218,603.5" fill="none" stroke="#1F3A5F" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="273.0" y1="57.5" x2="273.0" y2="67.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="269.0" y1="57.5" x2="269.0" y2="67.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="228.0" y1="603.5" x2="218.0" y2="597.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="228.0" y1="603.5" x2="218.0" y2="603.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="228.0" y1="603.5" x2="218.0" y2="609.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="232.0" y1="608.5" x2="232.0" y2="598.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<polyline points="280,278.5 258,278.5 258,349.5 218,349.5" fill="none" stroke="#1F3A5F" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="273.0" y1="273.5" x2="273.0" y2="283.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="269.0" y1="273.5" x2="269.0" y2="283.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="228.0" y1="349.5" x2="218.0" y2="343.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="228.0" y1="349.5" x2="218.0" y2="349.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="228.0" y1="349.5" x2="218.0" y2="355.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="232.0" y1="354.5" x2="232.0" y2="344.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<polyline points="280,278.5 258,278.5 258,586.5 218,586.5" fill="none" stroke="#1F3A5F" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="273.0" y1="273.5" x2="273.0" y2="283.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="269.0" y1="273.5" x2="269.0" y2="283.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="228.0" y1="586.5" x2="218.0" y2="580.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="228.0" y1="586.5" x2="218.0" y2="586.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="228.0" y1="586.5" x2="218.0" y2="592.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="232.0" y1="591.5" x2="232.0" y2="581.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<polyline points="450,62.5 468,62.5 468,465.5 450,465.5" fill="none" stroke="#1F3A5F" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="457.0" y1="67.5" x2="457.0" y2="57.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="461.0" y1="67.5" x2="461.0" y2="57.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="460.0" y1="465.5" x2="450.0" y2="459.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="460.0" y1="465.5" x2="450.0" y2="465.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="460.0" y1="465.5" x2="450.0" y2="471.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="464.0" y1="470.5" x2="464.0" y2="460.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<polyline points="450,62.5 484,62.5 484,79.5 528,79.5" fill="none" stroke="#1F3A5F" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="457.0" y1="67.5" x2="457.0" y2="57.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="461.0" y1="67.5" x2="461.0" y2="57.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="518.0" y1="79.5" x2="528.0" y2="85.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="518.0" y1="79.5" x2="528.0" y2="79.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="518.0" y1="79.5" x2="528.0" y2="73.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="514.0" y1="74.5" x2="514.0" y2="84.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<polyline points="450,62.5 484,62.5 484,248.5 528,248.5" fill="none" stroke="#1F3A5F" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="457.0" y1="67.5" x2="457.0" y2="57.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="461.0" y1="67.5" x2="461.0" y2="57.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="518.0" y1="248.5" x2="528.0" y2="254.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="518.0" y1="248.5" x2="528.0" y2="248.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="518.0" y1="248.5" x2="528.0" y2="242.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="514.0" y1="243.5" x2="514.0" y2="253.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<polyline points="450,62.5 484,62.5 484,383.5 528,383.5" fill="none" stroke="#1F3A5F" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="457.0" y1="67.5" x2="457.0" y2="57.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="461.0" y1="67.5" x2="461.0" y2="57.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="518.0" y1="383.5" x2="528.0" y2="389.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="518.0" y1="383.5" x2="528.0" y2="383.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="518.0" y1="383.5" x2="528.0" y2="377.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="514.0" y1="378.5" x2="514.0" y2="388.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<polyline points="450,278.5 500,278.5 500,231.5 528,231.5" fill="none" stroke="#1F3A5F" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="457.0" y1="283.5" x2="457.0" y2="273.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="461.0" y1="283.5" x2="461.0" y2="273.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="518.0" y1="231.5" x2="528.0" y2="237.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="518.0" y1="231.5" x2="528.0" y2="231.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="518.0" y1="231.5" x2="528.0" y2="225.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="514.0" y1="226.5" x2="514.0" y2="236.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<polyline points="450,278.5 500,278.5 500,366.5 528,366.5" fill="none" stroke="#1F3A5F" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="457.0" y1="283.5" x2="457.0" y2="273.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="461.0" y1="283.5" x2="461.0" y2="273.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="518.0" y1="366.5" x2="528.0" y2="372.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="518.0" y1="366.5" x2="528.0" y2="366.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="518.0" y1="366.5" x2="528.0" y2="360.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="514.0" y1="361.5" x2="514.0" y2="371.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<polyline points="450,278.5 500,278.5 500,518.5 528,518.5" fill="none" stroke="#1F3A5F" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="457.0" y1="283.5" x2="457.0" y2="273.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="461.0" y1="283.5" x2="461.0" y2="273.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="518.0" y1="518.5" x2="528.0" y2="524.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="518.0" y1="518.5" x2="528.0" y2="518.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="518.0" y1="518.5" x2="528.0" y2="512.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="514.0" y1="513.5" x2="514.0" y2="523.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<polyline points="450,278.5 500,278.5 500,704.5 528,704.5" fill="none" stroke="#1F3A5F" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="457.0" y1="283.5" x2="457.0" y2="273.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="461.0" y1="283.5" x2="461.0" y2="273.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="518.0" y1="704.5" x2="528.0" y2="710.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="518.0" y1="704.5" x2="528.0" y2="704.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="518.0" y1="704.5" x2="528.0" y2="698.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="514.0" y1="699.5" x2="514.0" y2="709.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<polyline points="698,687.5 718,687.5 718,856.5 698,856.5" fill="none" stroke="#1F3A5F" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="705.0" y1="692.5" x2="705.0" y2="682.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="709.0" y1="692.5" x2="709.0" y2="682.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="708.0" y1="856.5" x2="698.0" y2="850.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="708.0" y1="856.5" x2="698.0" y2="856.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="708.0" y1="856.5" x2="698.0" y2="862.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="712.0" y1="861.5" x2="712.0" y2="851.5" stroke="#1F3A5F" stroke-width="1.4"/>
+<polyline points="365.0,474 365.0,544" fill="none" stroke="#222" stroke-width="1.4" stroke-dasharray="5,4" stroke-linejoin="round"/>
+<text x="371.0" y="507.0" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#0B1F33">Fuel_Type</text>
+<text x="371.0" y="521.0" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#0B1F33">(lookup, no FK)</text>
+<text x="280" y="997" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#0B1F33">Notation:</text>
+<polyline points="342,993 398,993" fill="none" stroke="#1F3A5F" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="349.0" y1="998.0" x2="349.0" y2="988.0" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="353.0" y1="998.0" x2="353.0" y2="988.0" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="388.0" y1="993.0" x2="398.0" y2="999.0" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="388.0" y1="993.0" x2="398.0" y2="993.0" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="388.0" y1="993.0" x2="398.0" y2="987.0" stroke="#1F3A5F" stroke-width="1.4"/>
+<line x1="384.0" y1="988.0" x2="384.0" y2="998.0" stroke="#1F3A5F" stroke-width="1.4"/>
+<text x="404" y="997" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#0B1F33">one-to-many</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjZTM5ZjQxYy0yYmZlLTQ1N2UtYjRjOC0wMGI3YmRhMjYwYWMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOsaXtcHAcliZdREijkb9ZEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozOGY1OWY0Yi0yNjNlLTRiM2QtYmZlNC01N2VlODU3MzdmMzNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNop6DtpdHU85PGjFizTCNxewAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggrzzH6Iy4gmX77VqcNA62HghX7H7e158bUWzSVA9qSWCkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFWabVwavJ23i1BUzEnGx3YAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIBQtVgeoIV7XkJs6MoJPJc0oE8J9k+4R3Dz9/0bmXwTtZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0Gb5QZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmNlMzlmNDFjLTJiZmUtNDU3ZS1iNGM4LTAwYjdiZGEyNjBhYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjM5MjE4MDMzLWRlZGUtNDY0OS1hZjhmLTYyNTQ1MzRlZDE4NHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCvPMfojLiCZfvtWpw0DrYeCFfsft7XnxtRbNJUD2pJYKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggJK1iZzV74g3cD9QPP0rfNvjo5uZI+tW5qQrdbRJ9QfKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggpnUuvkmK69QdS5QeSAFGQsOnoDo3zdnTbJyFUOshQ7d0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJggvDvbWviQxY80PbA+cwYg3i6jMdgl6rFktHWzLZ/DTJfUZVBz18dwduAw8vTiOi/o2KOSdqJ7XfgpymtQEzU=</c2pa:manifest></metadata></svg>
